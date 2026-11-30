@@ -22,6 +22,6 @@
   "dependencies": {
     "@octokit/core": "^7.0.8",
     "@octokit/plugin-rest-endpoint-methods": "^18.0.0",
-    "commander": "^15.0.0"
+    "commander": "^15.1.0"
   }
 }
